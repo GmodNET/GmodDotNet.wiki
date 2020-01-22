@@ -5,7 +5,6 @@ For the sake of convenience GmodNET Runtime and Module API are separate packages
 # Version correspondence
 | GmodNET Runtime | GmodNET.API |
 |-----------------|-------------|
-|[v 0.5.0 Buzuluk](https://github.com/GlebChili/GmodDotNet/releases/tag/0.5.0-alpha) | [v 0.5.0](https://www.nuget.org/packages/GmodNET.API/0.5.0) [![NuGet](https://img.shields.io/badge/nuget-v0.5.0-blue)](https://www.nuget.org/packages/GmodNET.API/0.5.0)|
+|[v 0.5.2 Buzuluk](https://github.com/GlebChili/GmodDotNet/releases/tag/0.5.2-alpha) | [v 0.5.1](https://www.nuget.org/packages/GmodNET.API/0.5.1) [![NuGet](https://img.shields.io/badge/nuget-v0.5.1-blue)](https://www.nuget.org/packages/GmodNET.API/0.5.1)|
 |[v 0.4.2 Nakhodka](https://github.com/GlebChili/GmodDotNet/releases/tag/0.4.2-alpha) | [v 0.4.1](https://www.nuget.org/packages/GmodNET.API/0.4.1) [![NuGet](https://img.shields.io/badge/nuget-v0.4.1-blue)](https://www.nuget.org/packages/GmodNET.API/0.4.1)|
-|[v 0.4.1 Nakhodka](https://github.com/GlebChili/GmodDotNet/releases/tag/0.4.1-alpha) | [v 0.4.1](https://www.nuget.org/packages/GmodNET.API/0.4.1) [![NuGet](https://img.shields.io/badge/nuget-v0.4.1-blue)](https://www.nuget.org/packages/GmodNET.API/0.4.1)|
 |[v 0.3.1 Belgorod](https://github.com/GlebChili/GmodDotNet/releases/tag/v0.3.1-alpha) | [v 0.3.1](https://www.nuget.org/packages/GmodNET.API/0.3.1) [![NuGet](https://img.shields.io/badge/nuget-v0.3.1-blue)](https://www.nuget.org/packages/GmodNET.API/0.3.1)|
